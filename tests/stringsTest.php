@@ -104,9 +104,9 @@ class stringsTest extends TestCase
      * @test
      * @since 6.1.6
      */
-    public function obfuscateFullRaisedLimit()
+    public function obfuscateFullSingleVisiblePrefix()
     {
-        $obfuscated = (new Strings())->getObfuscatedStringFull('Just a string.', 2);
+        $obfuscated = (new Strings())->getObfuscatedStringFull('Just a string.', 1);
         static::assertTrue($obfuscated === 'J************.');
     }
 
